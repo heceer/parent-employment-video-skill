@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Media & Large Delivery Packages (never commit binaries)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.rar
+*.7z
+*.pdf
+*.docx
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python / Temp
+__pycache__/
+*.pyc
+.venv/
+tmp/
+scratch/
