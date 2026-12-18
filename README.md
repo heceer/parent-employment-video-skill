@@ -11,6 +11,7 @@
 parent-employment-video-skill/
 ├── skills/parent-employment-video-skill/     # 可直接挂载到 Agent 的独立家长向 Skill
 │   ├── SKILL.md                              # 核心总纲（9条红线、先扒热点、禁连续剧、大白话三刀法、视觉与核验）
+│   ├── 今日热点.md                           # 实时滚动的高校家长向就业一手热点情报池（配合第0步定选题）
 │   └── references/
 │       ├── 01_anti-throttle-and-handoff.md   # 防限流红线、4类收口配比、亲子转发暗钩、置顶基座与4份MVP资料、私聊转接
 │       ├── 02_openings-and-anti-fatigue.md   # 声画互补6大开场、F1-F4排期、6套骨架、五大锚点、大白话对照表与多校一鱼两吃
